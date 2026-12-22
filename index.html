@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Planet Alliance | Sustainable Agricultural Innovation</title>
+    <!-- Favicon / Tab Logo -->
+    <link rel="icon" type="image/png" href="images/WhatsApp Image 2026-08-18 at 3-remove-bg-io.png">
+    <link rel="apple-touch-icon" href="images/WhatsApp Image 2026-08-18 at 3-remove-bg-io.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Frosted Glass Transparent Fixed Header -->
+    <header class="tesla-header glass-panel">
+        <a href="#hero" class="brand-logo">
+            <img src="images/WhatsApp Image 2026-08-18 at 3-remove-bg-io.png" alt="Green Planet Alliance Logo" class="nav-logo">
+        </a>
+
+        <!-- 3-Line Hamburger Menu Toggle (Inside Header) -->
+        <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+
+        <nav class="nav-center">
+            <a href="#about">About</a>
+            <a href="#what-we-do">Services</a>
+            <a href="#products">Products</a>
+            <a href="#approach">Approach</a>
+            <a href="#impact">Impact</a>
+            <a href="#media">Media</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="social-links-header">
+            <!-- LinkedIn SVG -->
+            <a href="https://www.linkedin.com/in/himbaza-herve-7031b13a0/" aria-label="LinkedIn" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.75a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z"/></svg>
+            </a>
+            <!-- YouTube SVG -->
+            <a href="https://www.youtube.com/watch?v=GrjE29G_6Uk" aria-label="YouTube" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>
+            </a>
+            <!-- Facebook SVG -->
+            <a href="https://web.facebook.com/login/web/?email=niyogakizaemmanuel3%40gmail.com&next=https%3A%2F%2Fweb.facebook.com%2Fplaneteerhq%2Fvideos%2Fmeet-herve-himbaza-a-planeteer-in-kimisagara-kigali-rwanda-herves-community-face%2F1569847674843631%2F%3F_rdc%3D1%26_rdr%23&is_from_lara=1" aria-label="Facebook" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+            </a>
+            <!-- Instagram SVG -->
+            <a href="https://www.instagram.com/reel/DanoGZ_NgmG/" aria-label="Instagram" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Full-Viewport Snap Container (100vh) -->
+    <main class="snap-container">
+
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="snap-section">
+            <div class="bg-media">
+                <img src="images/oyster-mushrooms.jpg" alt="Mushroom Cultivation Substrate">
+                <div class="overlay-gradient"></div>
+            </div>
+            <div class="section-content">
+                <div class="header-group">
+                    <h1>GREEN PLANET ALLIANCE</h1>
+                    <p class="hero-subtitle">Sustainable Agriculture. Better Nutrition. Stronger Communities.</p>
+                </div>
+                <div class="cta-group">
+                    <a href="#products" class="btn btn-primary">Explore Products</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT US SECTION -->
+        <section id="about" class="snap-section">
+            <div class="bg-media">
+                <div class="dark-solid-bg"></div>
+            </div>
+            <div class="section-content layout-split">
+                <div class="split-left">
+                    <span class="sub-tag">ABOUT OUR ALLIANCE</span>
+                    <h2 class="split-title">Building Resilient Food Systems Across Rwanda</h2>
+                    <p class="short-para lead">Green Planet Alliance is an agricultural enterprise driving sustainable mushroom farming, technical capacity building, and value addition to tackle food insecurity and empower rural communities.</p>
+                </div>
+                <div class="split-right">
+                    <div class="text-unit">
+                        <span class="block-label">OUR MISSION</span>
+                        <p class="short-para">To supply fresh, nutritious, and affordable oyster mushrooms while empowering communities and contributing to the fight against malnutrition through sustainable agriculture.</p>
+                    </div>
+                    <div class="text-unit">
+                        <span class="block-label">OUR VISION</span>
+                        <p class="short-para">To become a leading mushroom and sustainable agribusiness company in Rwanda, creating innovative value-added products while empowering local communities and contributing to food security and economic development.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES SECTION -->
+        <section id="what-we-do" class="snap-section">
+            <div class="bg-media">
+                <img src="images/images.jpeg" alt="Farmer Training Operations">
+                <div class="overlay-gradient-heavy"></div>
+            </div>
+            <div class="section-content">
+                <div class="header-group">
+                    <span class="sub-tag">SERVICES & OFFERINGS</span>
+                    <h2>Comprehensive Agribusiness Solutions</h2>
+                </div>
+
+                <div class="text-rows-wrapper borderless-services">
+                    <div class="text-row-item">
+                        <h3>Fresh Oyster Mushroom Production</h3>
+                        <p class="short-para">Cultivating organic, premium-grade oyster mushrooms using modern vertical farming technologies for high yield and environmental efficiency.</p>
+                    </div>
+                    <div class="text-row-item">
+                        <h3>Value-Added Mushroom Products</h3>
+                        <p class="short-para">Processing fresh harvests into shelf-stable, highly nutritious foods including dried mushrooms and micronutrient-dense mushroom powder.</p>
+                    </div>
+                    <div class="text-row-item">
+                        <h3>Mushroom Cultivation Training</h3>
+                        <p class="short-para">Delivering practical, hands-on agricultural workshops covering substrate preparation, lab inoculation, spawning, and harvest techniques.</p>
+                    </div>
+                    <div class="text-row-item">
+                        <h3>Educational Visits & Study Trips</h3>
+                        <p class="short-para">Hosting academic institutions, agricultural cooperatives, and research groups at our Kigali facilities for guided field demonstrations.</p>
+                    </div>
+                    <div class="text-row-item">
+                        <h3>Sustainable Agricultural Practices</h3>
+                        <p class="short-para">Advancing circular agriculture by upcycling local crop waste into mushroom growth substrates and returning spent substrate as organic bio-fertilizer.</p>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary">Book Technical Training</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PRODUCTS SECTION -->
+        <section id="products" class="snap-section">
+            <div class="bg-media">
+                <div class="dark-solid-bg"></div>
+            </div>
+            <div class="section-content">
+                <div class="header-group">
+                    <span class="sub-tag">PRODUCT CATALOGUE</span>
+                    <h2>Organic Yields & Growing Supplies</h2>
+                </div>
+
+                <div class="products-inline-showcase">
+                    <div class="product-column">
+                        <div class="img-frame">
+                            <img src="images/oyster-mushrooms.jpg" alt="Fresh Oyster Mushrooms">
+                        </div>
+                        <h3>Fresh Oyster Mushrooms</h3>
+                        <p class="short-para">Harvested daily in Kigali. Exceptionally rich in protein, amino acids, and essential minerals for healthy diet supplementation.</p>
+                        <span class="spec-text">Daily Harvest • 100% Organic</span>
+                    </div>
+
+                    <div class="product-column">
+                        <div class="img-frame">
+                            <img src="images/istockphoto-902850606-612x612.jpg" alt="Dried Mushrooms">
+                        </div>
+                        <h3>Dried Mushrooms</h3>
+                        <p class="short-para">Dehydrated under strict hygienic standards. Long shelf-life gourmet mushrooms ideal for year-round culinary use.</p>
+                        <span class="spec-text">12-Month Shelf Life • Natural Flavor</span>
+                    </div>
+
+                    <div class="product-column">
+                        <div class="img-frame">
+                            <img src="images/istockphoto-2162376483-612x612.jpg" alt="Mushroom Powder">
+                        </div>
+                        <h3>Mushroom Powder</h3>
+                        <p class="short-para">Finely ground superfood powder engineered to easily enrich daily household meals, soups, and porridge nutrition.</p>
+                        <span class="spec-text">Micronutrient Blend • Zero Additives</span>
+                    </div>
+
+                    <div class="product-column">
+                        <div class="img-frame">
+                            <img src="images/IMG_8387.jpeg" alt="Growing Tubes">
+                        </div>
+                        <h3>Mushroom Growing Tubes</h3>
+                        <p class="short-para">Fully inoculated and colonized substrate tubes ready for instant fruiting at home or small scale commercial farms.</p>
+                        <span class="spec-text">High-Yield Strain • Ready to Fruit</span>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. APPROACH & MARKET SECTION -->
+        <section id="approach" class="snap-section">
+            <div class="bg-media">
+                <img src="images/images (3).jpeg" alt="Sustainable Value Chain">
+                <div class="overlay-gradient-heavy"></div>
+            </div>
+            <div class="section-content">
+                <div class="header-group">
+                    <span class="sub-tag">VALUE CHAIN & MARKET</span>
+                    <h2>Integrated Agribusiness Strategy</h2>
+                </div>
+
+                <div class="marquee-wrapper">
+                    <div class="marquee-track" id="marqueeTrack">
+                        <span class="marquee-pill">1. Cultivation</span>
+                        <span class="marquee-dot">&bull;</span>
+                        <span class="marquee-pill">2. Fresh Harvest</span>
+                        <span class="marquee-dot">&bull;</span>
+                        <span class="marquee-pill">3. Processing</span>
+                        <span class="marquee-dot">&bull;</span>
+                        <span class="marquee-pill">4. Value Addition</span>
+                        <span class="marquee-dot">&bull;</span>
+                        <span class="marquee-pill">5. Market Distribution</span>
+                        <span class="marquee-dot">&bull;</span>
+                        <span class="marquee-pill">6. Community Impact</span>
+                        <span class="marquee-dot">&bull;</span>
+                    </div>
+                </div>
+
+                <div class="strategy-text-grid">
+                    <div class="strat-unit">
+                        <h3>OUR MARKET REACH</h3>
+                        <p class="short-para">We supply households, hotels, restaurants, health-conscious consumers, and regional fresh food markets in Kigali and surrounding districts, satisfying rapid demand for nutritious protein alternatives.</p>
+                    </div>
+                    <div class="strat-unit">
+                        <h3>OUR GROWTH TRAJECTORY</h3>
+                        <p class="short-para">Expanding production volume, multiplying youth extension hubs, and establishing robust supply partnerships to guarantee year-round availability across urban and rural markets.</p>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="#impact" class="btn btn-secondary">Explore Our Impact</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. IMPACT & CORE COMMITMENTS SECTION -->
+        <section id="impact" class="snap-section">
+            <div class="bg-media">
+                <div class="dark-solid-bg"></div>
+            </div>
+            <div class="section-content">
+                <div class="header-group">
+                    <span class="sub-tag">COMMUNITY COMMITMENTS</span>
+                    <h2>Measurable Social & Environmental Value</h2>
+                </div>
+
+                <div class="impact-columns-wrap">
+                    <div class="impact-column">
+                        <h3>KEY IMPACT PILLARS</h3>
+                        <p class="short-para"><strong class="highlight-white">Nutrition:</strong> Delivering high-protein food solutions to combat malnutrition.</p>
+                        <p class="short-para"><strong class="highlight-white">Youth & Women Empowerment:</strong> Creating direct employment, technical skills, and entrepreneurship tools.</p>
+                        <p class="short-para"><strong class="highlight-white">Sustainable Employment:</strong> Generating income opportunities across farming and processing value chains.</p>
+                        <p class="short-para"><strong class="highlight-white">Environmental Sustainability:</strong> Converting waste into food and valuable organic bio-fertilizer.</p>
+                    </div>
+
+                    <div class="impact-column border-left-divider">
+                        <h3>CORE VALUES</h3>
+                        <p class="short-para"><strong class="highlight-white">Quality:</strong> Strict adherence to high-yield cultivation standards.</p>
+                        <p class="short-para"><strong class="highlight-white">Affordability:</strong> Ensuring nutrient-rich foods remain accessible to all communities.</p>
+                        <p class="short-para"><strong class="highlight-white">Sustainability:</strong> Protecting ecosystems via circular economy agricultural practices.</p>
+                        <p class="short-para"><strong class="highlight-white">Community & Innovation:</strong> Driving shared economic prosperity through modern methods.</p>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="#team" class="btn btn-primary">Meet Our Leadership</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. MEDIA SECTION -->
+        <section id="media" class="snap-section">
+            <div class="bg-media">
+                <img src="images/images (2).jpeg">
+                <div class="overlay-gradient-heavy"></div>
+            </div>
+            <div class="section-content">
+                <div class="header-group">
+                    <span class="sub-tag">OPERATIONS IN ACTION</span>
+                    <h2>Facilities & Field Demonstrations</h2>
+                </div>
+
+                <div class="video-display-pair">
+                    <div class="video-unit">
+                       <video controls poster="images/your-thumbnail-image.jpg">
+                       <source src="images/WhatsApp Video 2026-08-12 at 8.21.14 PM.mp4" type="video/mp4">
+                       Your browser does not support HTML video.
+                       </video>
+                        <p class="short-para caption">Mushroom Inoculation & Cultivation Operations</p>
+                    </div>
+                    <div class="video-unit">
+                        <video controls poster="images/your-thumbnail-image.jpg">
+                         <source src="images/WhatsApp Video 2026-08-12 at 8.20.50 PM.mp4" type="video/mp4">
+                         Your browser does not support HTML video.
+                         </video>
+                        <p class="short-para caption">Farmer Training & Extension Workshops</p>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-secondary">Schedule Site Visit</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. TEAM SECTION -->
+        <section id="team" class="snap-section">
+            <div class="bg-media">
+                <div class="dark-solid-bg"></div>
+            </div>
+            <div class="section-content">
+                <div class="header-group">
+                    <span class="sub-tag">LEADERSHIP</span>
+                    <h2>Our Founders & Executive Leadership</h2>
+                </div>
+
+                <div class="team-profiles-wrap">
+                    <div class="team-profile-unit">
+                        <img src="images/WhatsApp Image 2026-08-12 at 8.44.06 AM.jpeg" alt="Herve Himbaza" class="profile-photo">
+                        <h3>Herve Himbaza</h3>
+                        <span class="role-title">LEADERSHIP & OPERATIONS</span>
+                        <p class="short-para"> co-founder of Green Planet Alliance with experience in mushroom cultivation and a strong interest in sustainable agriculture and community development.</p>
+                    </div>
+
+                    <div class="team-profile-unit">
+                        <img src="images/WhatsApp Image 2026-08-12 at 10.36.35 AM.jpeg" alt="Emmanuel Ahishakiye" class="profile-photo">
+                        <h3>Emmanuel Ahishakiye</h3>
+                        <span class="role-title">PRODUCTION & TECHNICAL LEAD</span>
+                        <p class="short-para">co-founder of Green Planet Alliance, contributing to the development and growth of the company's mushroom production and agribusiness activities.</p>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary">Contact Leadership</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CONTACT & FOOTER SECTION -->
+        <section id="contact" class="snap-section">
+            <div class="bg-media">
+                <div class="dark-solid-bg"></div>
+            </div>
+            <div class="section-content contact-section-layout">
+                <div class="header-group">
+                    <span class="sub-tag">CONNECT WITH US</span>
+                    <h2>Get In Touch</h2>
+                </div>
+
+                <div class="contact-split-container">
+                    <div class="contact-info-block">
+                        <span class="block-label">HEADQUARTERS</span>
+                        <p class="short-para">Kinyinya Sector, Gasabo District<br>Kigali, Rwanda</p>
+
+                        <span class="block-label" style="margin-top: 24px;">DIRECT LINES</span>
+                        <p class="short-para">Email: grepa2024@gmail.com<br>Phone: +250 790 117 796</p>
+                    </div>
+
+                    <div class="contact-form-block">
+                        <form id="contactForm" action="https://web3forms.com" method="POST">
+                            <input type="hidden" name="access_key" value="a57d7790-18e9-4ede-bea1-236dc3eba14d">
+                            <div class="form-input-group">
+                                <input type="text" name="from_name" placeholder="Full Name" required>
+                            </div>
+                            <div class="form-input-group">
+                                <input type="email" name="reply_to" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-input-group">
+                                <textarea name="message" rows="3" placeholder="Message or Product Inquiry" required></textarea>
+                            </div>
+                            <button type="submit" id="submitBtn" class="btn btn-primary btn-full">Submit Request</button>
+                        </form>
+                    </div>
+                </div>
+
+                <footer class="tesla-footer">
+                    <div class="footer-social-svgs">
+                        <!-- LinkedIn SVG -->
+                        <a href="https://www.linkedin.com/in/himbaza-herve-7031b13a0/" aria-label="LinkedIn" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.75a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z"/></svg>
+                        </a>
+                        <!-- YouTube SVG -->
+                        <a href="https://www.youtube.com/watch?v=GrjE29G_6Uk" aria-label="YouTube" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>
+                        </a>
+                        <!-- Facebook SVG -->
+                        <a href="https://web.facebook.com/planeteerhq/videos/meet-herve-himbaza-a-planeteer-in-kimisagara-kigali-rwanda-herves-community-face/1569847674843631/?_rdc=1&_rdr#" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+                        </a>
+                        <!-- Instagram SVG -->
+                        <a href="https://www.instagram.com/reel/DanoGZ_NgmG/" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                    <p class="copyright-text">Green Planet Alliance &copy; 2026. Kinyinya Sector, Gasabo District, Kigali, Rwanda. All Rights Reserved.</p>
+                </footer>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Floating WhatsApp Widget -->
+    <div class="wa-widget-host">
+        <div class="wa-popup-chat" id="waPopupChat">
+            <div class="wa-popup-header">
+                <img src="images/WhatsApp Image 2026-08-18 at 3-remove-bg-io.png" alt="Green Planet Alliance Logo" class="wa-avatar" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+                <div class="wa-header-meta">
+                    <span class="wa-title">Green Planet Alliance</span>
+                    <span class="wa-status"><span class="wa-dot"></span> Typically replies quickly</span>
+                </div>
+                <button class="wa-close" id="waCloseBtn">&times;</button>
+            </div>
+            <div class="wa-popup-body">
+                <div class="wa-message-bubble">
+                    <p>Hello! 👋 Welcome to Green Planet Alliance. How can we assist you with our products, training programs, or services?</p>
+                    <span class="wa-time-stamp">Just now</span>
+                </div>
+            </div>
+            <div class="wa-popup-footer">
+                <input type="text" id="waInput" placeholder="Type a message..." autocomplete="off">
+                <button id="waSendBtn" class="wa-send-btn" aria-label="Send">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <button class="wa-trigger-btn" id="waTriggerBtn" aria-label="Chat with us on WhatsApp">
+            <span class="wa-hover-label">Chat with us</span>
+            <svg class="wa-icon" width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF">
+                <path d="M19.05 4.91A9.816 9.816 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7.01 15.24h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.18c-.25-.12-1.47-.72-1.69-.8-.23-.08-.39-.12-.56.12-.17.25-.64.8-.79.96-.15.17-.3.19-.55.07-.25-.12-1.05-.39-2.01-1.24-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.83-.2-.48-.4-.41-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.76 2.69 4.27 3.77.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.18-.48-.3z"/>
+            </svg>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
